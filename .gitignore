@@ -1,0 +1,60 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDEs
+/.idea/
+*.iml
+/.classpath
+/.project
+/.settings/
+/.vscode/
+
+# Build directories
+/bin/
+/target/
+/build/
+/out/
+
+# Maven
+log/
+.settings/
+dependency-reduced-pom.xml
+release.properties
+
+# Gradle
+.gradle/
+build/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Save files
+*.swp
+*~
+
+# Generated files
+*.class
+
+# Credentials
+credentials.properties
+
